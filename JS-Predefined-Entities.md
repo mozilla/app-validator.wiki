@@ -48,4 +48,8 @@ Lambdas should return a <code>JSWrapper</code> object that should replace the ou
 <td>typeof</td>
 <td><b>string:</b> If present, this will be the output of `typeof foo` where `foo` is the global object.</td>
 </tr>
+<tr>
+<td>undefined</td>
+<td><b>bool:</b> If present and truthy, this value will be of type "undefined".</td>
+</tr>
 </table>
